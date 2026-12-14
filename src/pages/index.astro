@@ -49,30 +49,24 @@ const pagination =
           &ldquo;The intentions of a man&rsquo;s heart are deep waters, but a man of understanding
           draws them out.&rdquo; <cite>Proverbs 20:5</cite>
         </p>
-        {
-          categories.length ? (
-            <div class="category-meta">
-              <a class="category-chip" href="/categories">
-                All Categories
-              </a>
-              <ul class="category-list">
-                {categories.map((category) => (
-                  <li>
-                    <a
-                      class="category-chip"
-                      data-category-group={
-                        category.groupCode ? category.groupCode.toLowerCase() : undefined
-                      }
-                      href={`/categories/${category.id}`}
-                    >
-                      {category.name}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : null
-        }
+        {categories.length ? (
+          <div class="category-meta">
+            <a class="category-chip" href="/categories"> All Categories </a>
+            <ul class="category-list">
+              {categories.map((category) => <li>
+                <a
+                  class="category-chip"
+                  data-category-group={
+                    category.groupCode ? category.groupCode.toLowerCase() : undefined
+                  }
+                  href={`/categories/${category.id}`}
+                >
+                  {category.name}
+                </a>
+              </li>)}
+            </ul>
+          </div>
+        ) : null}
       </div>
     </fragment>
   </QuestionFeed>
