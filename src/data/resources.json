@@ -79,5 +79,23 @@
     "title": "Website",
     "bio": "Classic Christian books, carefully edited for today's readers. Free to read and download!",
     "sortOrder": 26
+  },
+  {
+    "id": "usa",
+    "logo": "/images/resources/usa.png",
+    "name": "A Patriot's Catechism",
+    "url": "https://usa.catechize.ing/",
+    "title": "Site",
+    "bio": "Questions and answers about the United States Constitution.",
+    "sortOrder": 61
+  },
+  {
+    "id": "abolition",
+    "logo": "/images/resources/abolition.png",
+    "name": "abolition.ing",
+    "url": "https://abolition.ing/",
+    "title": "Site",
+    "bio": "Questions and answers on abolishing abortion.",
+    "sortOrder": 62
   }
 ]
